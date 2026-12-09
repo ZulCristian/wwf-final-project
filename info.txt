@@ -1,0 +1,4 @@
+GitHub repository URL : (isi setelah membuat repo, mis. https://github.com/USERNAME/wwf-final-project)
+Live Vercel URL       : (isi setelah deploy, mis. https://wwf-final-project.vercel.app)
+Approved homepage URL : https://www.worldwildlife.org
+Custom domain         : (isi nama domain kamu)
